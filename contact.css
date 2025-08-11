@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Protest+Guerrilla&family=Roboto:ital,wght@0,100..900;1,100..900&family=Special+Gothic+Condensed+One&display=swap');
+*{
+    font-family: "Outfit", sans-serif;
+}
+body{
+    background: #FCEEF5;
+}
+.breadcrumbs{
+    padding-top: 40px;
+    text-align: center;
+    background: #FCEEF5;
+}
+.breadcrumbs .border-bottom{
+    border-bottom: 2px solid gray;
+    margin-left: 80px;
+    margin-right: 80px;
+}
+.breadcrumbs h1{
+    font-size: 136px;
+    color: rgb(15, 23, 42);
+    padding-bottom: 10px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+    line-height: 146px;
+}
+
+/* info */
+.head{
+    display: flex;
+}
+.head h2{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+}
+.location-info{
+    padding-left: 30px;
+}
+.location{
+    margin-right: 20px;
+    font-size: 18px;
+    background-color: #EA559D;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+}
+.location i{
+    padding: 10px 10px;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px ;
+    color: rgb(15, 23, 42);
+    
+}
+.info p{
+    font-size: 16px;
+    color: rgb(69, 79, 94);
+    margin-left: 60px;
+    font-weight: 400;
+    font-family: "DM sans", sans-serif;
+    margin-top: -10px;
+}
+.google-map{
+    width: 90%;
+    height: 100%;
+}
+.google-map img{
+    width: 100%;
+    justify-content: center;
+    margin-left: 70px;
+}
+.contact-section{
+    display: flex;
+    width: 100%;
+    gap: 130px;
+    padding: 80px;
+}
+.left-side{
+    width: 500px;
+}
+.left-content h1{
+    padding-bottom: 30px;
+    color: rgb(15, 23, 42);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 42px;
+}
+.left-content p{
+    color: rgb(69, 79, 94);
+    font-size: 17px;
+    padding-bottom: 40px;
+    font-family: "DM sans", sans-serif;
+    font-weight: 400;
+    line-height: 26px;
+}
+.left-content h2{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    padding-bottom: 10px;
+    color: rgb(15, 23, 42);
+}
+.left-content .info-link{
+    display: flex;
+    list-style: none;
+    margin: 15px 0;
+    font-family: "DM sans", sans-serif;
+    color: rgb(15, 23, 42);
+    font-weight: 400;
+}
+.info-link i{
+    color: rgb(15, 23, 42);
+    font-size: 16px;
+    margin-top: 8px;
+}
+.info-link li{
+    font-size: 16px;
+    margin-left: 20px;
+}
+.date {
+    line-height: 30px;
+}
+.date i{
+    margin-top: 20px;
+}
+.center-content{
+    padding-bottom: 50px;
+}
+.bottom-content h3{
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+    color: rgb(15, 23, 42);
+}
+.bottom-content .social-icons{
+    margin: 18px;
+    margin-left: -10px;
+    color: #3e485c;
+}
+.social-icons i{
+    font-size: 20px;
+}
+.social-icons i:hover{
+    color: rgb(15, 23, 42);
+}
+
+/* form  */
+.right-side{
+    width: 700px;
+}
+.form h2{
+    color: rgb(15, 23, 42);
+    font-size: 20px;
+    padding-bottom: 40px;
+    font-weight: 600;
+}
+.form label{
+    color:rgb(123, 126, 130);
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    padding-bottom: 10px;
+    font-family: "DM sans", sans-serif;
+    font-weight: 600;
+}
+.form label span{
+    color: #f00;
+    margin: 5px;
+}
+.form input{
+    width: 100%;
+    height: 50px;
+    margin-bottom: 30px;
+    outline: none;
+    border: 1px solid rgb(218, 218, 218);
+    padding: 10px;
+    font-size: 16px;
+}
+.form textarea{
+    outline: none;
+    border: 1px solid rgb(218, 218, 218);
+    width: 100%;
+    height: 130px;
+    display: block;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+.form button{
+    padding: 13px 30px;
+    font-size: 14px;
+    background: transparent;
+    font-family: "DM sans", sans-serif;
+    font-weight: 600;
+    color: rgb(15, 23, 42);
+    outline: none;
+    border: 1px solid rgb(15, 23, 42);
+    cursor: pointer;
+}
+.form button:hover{
+    color: #fff;
+    background-color:rgb(15, 23, 42);
+}
